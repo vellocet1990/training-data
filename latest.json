@@ -11,7 +11,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-05T21:22:34.770233",
+    "last_updated": "2026-12-06T02:30:22.008311",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.2.0"
@@ -32,10 +32,10 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 5.94,
-      "atl": 7.73,
-      "tsb": -1.79,
-      "ramp_rate": 0.52,
+      "ctl": 5.8,
+      "atl": 6.7,
+      "tsb": -0.9,
+      "ramp_rate": 0.51,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
@@ -59,9 +59,9 @@
   "derived_metrics": {
     "recovery_index": null,
     "hrv_baseline_7d": null,
-    "rhr_baseline_7d": 55.2,
+    "rhr_baseline_7d": 55.3,
     "hrv_baseline_28d": null,
-    "rhr_baseline_28d": 55.6,
+    "rhr_baseline_28d": 55.5,
     "latest_hrv": null,
     "latest_rhr": null,
     "acwr": 1.93,
@@ -124,10 +124,10 @@
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
     "sleep_score": null,
-    "calculation_timestamp": "2026-12-05T21:22:34.770148",
+    "calculation_timestamp": "2026-12-06T02:30:22.008182",
     "data_quality": {
       "hrv_data_points": 0,
-      "rhr_data_points": 4,
+      "rhr_data_points": 3,
       "activities_7d": 1,
       "activities_28d": 3,
       "planned_workouts_7d": 1,
@@ -191,21 +191,6 @@
     }
   ],
   "wellness_data": [
-    {
-      "date": "2026-11-29",
-      "weight_kg": null,
-      "resting_hr": 55,
-      "hrv_rmssd": null,
-      "hrv_sdnn": null,
-      "sleep_hours": null,
-      "sleep_quality": null,
-      "sleep_score": null,
-      "mental_energy": null,
-      "fatigue": null,
-      "soreness": null,
-      "avg_sleeping_hr": null,
-      "vo2max": null
-    },
     {
       "date": "2026-11-30",
       "weight_kg": null,
@@ -295,6 +280,21 @@
       "soreness": null,
       "avg_sleeping_hr": null,
       "vo2max": null
+    },
+    {
+      "date": "2026-12-06",
+      "weight_kg": null,
+      "resting_hr": null,
+      "hrv_rmssd": null,
+      "hrv_sdnn": null,
+      "sleep_hours": null,
+      "sleep_quality": null,
+      "sleep_score": null,
+      "mental_energy": null,
+      "fatigue": null,
+      "soreness": null,
+      "avg_sleeping_hr": null,
+      "vo2max": null
     }
   ],
   "planned_workouts": [],
@@ -303,6 +303,6 @@
     "total_tss": 59,
     "activities_count": 1,
     "avg_hrv": null,
-    "avg_resting_hr": 55.2
+    "avg_resting_hr": 55.3
   }
 }
